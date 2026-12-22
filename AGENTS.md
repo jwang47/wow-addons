@@ -54,7 +54,7 @@ neon is the best model now"):
 
 1. Gemini 4 Neon, once the shared review workflow in `jwhex00/runners`
    can run it on this repository. It cannot yet.
-2. Codex GPT-6.2 Astra, by hand until this repository has a `/review` caller.
+2. Codex GPT-6.3 Astra, by hand until this repository has a `/review` caller.
 3. A fresh Opus 5.5 agent, when neither is available (Fable 5.2 for a
    high-risk change).
 
